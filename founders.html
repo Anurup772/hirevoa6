@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hirevoa | Founder Profiles</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+
+        <!-- Navbar -->
+    <nav id="navbar" class="navbar">
+        <div class="navbar-container">
+            <a href="./index.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="text-gradient"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                Hirevoa
+            </a>
+            <div class="nav-links">
+                <a href="./index.html" class="nav-link" style="display:none;">Home</a>
+                <a href="./ideas.html" class="nav-link">Ideas</a>
+                <a href="./cofounder.html" class="nav-link">Co-founder</a>
+                <a href="./join.html" class="nav-link">Join</a>
+                <a href="./learning.html" class="nav-link">Learning</a>
+                <a href="./mentors.html" class="nav-link">Mentors</a>
+                <a href="./community.html" class="nav-link">Community</a>
+                <a href="./demo.html" class="nav-link">Demo Day</a>
+                <a href="./founders.html" class="nav-link">Founders</a>
+                <a href="./about.html" class="nav-link">About</a>
+                <a href="./contact.html" class="nav-link">Contact</a>
+                <button class="btn btn-primary" onclick="openModal('Get Started', 'Create your founder profile.')">Join Now</button>
+            </div>
+             <button id="mobile-menu-btn" class="mobile-menu-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M4 6h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="./index.html" class="nav-link" style="display:none;">Home</a>
+            <a href="./ideas.html" class="nav-link">Ideas</a>
+            <a href="./cofounder.html" class="nav-link">Co-founder</a>
+            <a href="./join.html" class="nav-link">Join</a>
+            <a href="./learning.html" class="nav-link">Learning</a>
+            <a href="./mentors.html" class="nav-link">Mentors</a>
+            <a href="./community.html" class="nav-link">Community</a>
+            <a href="./demo.html" class="nav-link">Demo Day</a>
+            <a href="./founders.html" class="nav-link">Founders</a>
+            <a href="./about.html" class="nav-link">About</a>
+            <a href="./contact.html" class="nav-link">Contact</a>
+            <button class="btn btn-primary" style="margin-top:1rem;" onclick="openModal('Get Started', 'Create your founder profile.')">Join Now</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="section" style="padding-top:12rem; min-height:100vh;">
+        <div class="container fade-in-up">
+            <div class="text-center mb-16">
+                <h1 class="heading-lg">Founder Profiles</h1>
+                <p class="subtitle">10,000+ ambitious creators building the future.</p>
+            </div>
+
+            <div class="grid-3 text-center">
+                <div class="glass-card interactive-card">
+                    <img src="https://images.pexels.com/photos/356056/pexels-photo-356056.jpeg" style="width:96px; height:96px; border-radius:50%; object-fit:cover; margin:0 auto 1.5rem;">
+                    <h3 class="heading-md">Alex Rivera</h3>
+                    <p class="text-muted mb-4">Full Stack Dev &bull; 2 Exits</p>
+                    <button class="btn btn-secondary" style="width:100%;" onclick="openModal('Connect with Alex', 'Send a direct message.')">Message</button>
+                </div>
+                
+                 <div class="glass-card interactive-card">
+                    <img src="https://images.pexels.com/photos/6774944/pexels-photo-6774944.jpeg" style="width:96px; height:96px; border-radius:50%; object-fit:cover; margin:0 auto 1.5rem;">
+                    <h3 class="heading-md">Sarah Jenkins</h3>
+                    <p class="text-muted mb-4">GTM Specialist &bull; Growth</p>
+                    <button class="btn btn-secondary" style="width:100%;" onclick="openModal('Connect with Sarah', 'Send a direct message.')">Message</button>
+                </div>
+
+                 <div class="glass-card interactive-card">
+                    <img src="https://images.pexels.com/photos/7213439/pexels-photo-7213439.jpeg" style="width:96px; height:96px; border-radius:50%; object-fit:cover; margin:0 auto 1.5rem;">
+                    <h3 class="heading-md">Marcus R.</h3>
+                    <p class="text-muted mb-4">Product Designer &bull; UX/UI</p>
+                    <button class="btn btn-secondary" style="width:100%;" onclick="openModal('Connect with Marcus', 'Send a direct message.')">Message</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="./script.js"></script>
+</body>
+</html>
+
+

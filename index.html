@@ -1,0 +1,342 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hirevoa | Launch Your Startup</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p id="loading-text" style="color:var(--text-muted); font-weight:500;">Loading Hirevoa animation...</p>
+    </div>
+
+    <!-- Background Glows -->
+    
+    
+
+        <!-- Navbar -->
+    <nav id="navbar" class="navbar">
+        <div class="navbar-container">
+            <a href="./index.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="text-gradient"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                Hirevoa
+            </a>
+            <div class="nav-links">
+                <a href="./index.html" class="nav-link" style="display:none;">Home</a>
+                <a href="./ideas.html" class="nav-link">Ideas</a>
+                <a href="./cofounder.html" class="nav-link">Co-founder</a>
+                <a href="./join.html" class="nav-link">Join</a>
+                <a href="./learning.html" class="nav-link">Learning</a>
+                <a href="./mentors.html" class="nav-link">Mentors</a>
+                <a href="./community.html" class="nav-link">Community</a>
+                <a href="./demo.html" class="nav-link">Demo Day</a>
+                <a href="./founders.html" class="nav-link">Founders</a>
+                <a href="./about.html" class="nav-link">About</a>
+                <a href="./contact.html" class="nav-link">Contact</a>
+                <button class="btn btn-primary" onclick="openModal('Get Started', 'Create your founder profile.')">Join Now</button>
+            </div>
+             <button id="mobile-menu-btn" class="mobile-menu-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M4 6h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="./index.html" class="nav-link" style="display:none;">Home</a>
+            <a href="./ideas.html" class="nav-link">Ideas</a>
+            <a href="./cofounder.html" class="nav-link">Co-founder</a>
+            <a href="./join.html" class="nav-link">Join</a>
+            <a href="./learning.html" class="nav-link">Learning</a>
+            <a href="./mentors.html" class="nav-link">Mentors</a>
+            <a href="./community.html" class="nav-link">Community</a>
+            <a href="./demo.html" class="nav-link">Demo Day</a>
+            <a href="./founders.html" class="nav-link">Founders</a>
+            <a href="./about.html" class="nav-link">About</a>
+            <a href="./contact.html" class="nav-link">Contact</a>
+            <button class="btn btn-primary" style="margin-top:1rem;" onclick="openModal('Get Started', 'Create your founder profile.')">Join Now</button>
+        </div>
+    </nav>
+
+    <!-- Canvas Scrollytelling Hero -->
+    <div class="hero-scroll-container">
+        <div class="hero-sticky">
+            <div class="canvas-container">
+                <canvas id="heroCanvas"></canvas>
+            </div>
+            <div class="hero-content">
+                <span class="hero-subtitle">V2.0 is Live &bull; Built for ambitious founders</span>
+                <h1 class="heading-xl">Where ideas become <br/><span class="text-gradient">real startups.</span></h1>
+                <p class="subtitle" style="font-size:1.25rem;">The premium ecosystem for young founders. Find co-founders, access AI tools, get mentored, and launch your product seamlessly.</p>
+                <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+                    <button class="btn btn-primary" style="padding:1rem 2rem; font-size:1.1rem;" onclick="openModal('Start Building', 'Post your idea or browse others.')">Start Building</button>
+                    <a href="#pricing" class="btn btn-secondary" style="padding:1rem 2rem; font-size:1.1rem;">View Premium</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+        <div class="container">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="heading-lg">Everything you need to launch.</h2>
+                <p class="subtitle">Stop switching between 10 different tools. Hirevoa connects the entire startup lifecycle in one beautiful platform.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="glass-card interactive-card fade-in-up">
+                    <div style="width:48px; height:48px; border-radius:12px; background:rgba(0,123,255,0.1); color:var(--accent-electric); display:flex; align-items:center; justify-content:center; margin-bottom:1.5rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3 class="heading-md">Targeted Co-founder Match</h3>
+                    <p class="text-muted">Our algorithm pairs technical and business founders based on skill gaps, vision alignment, and commitment levels.</p>
+                </div>
+
+                <div class="glass-card interactive-card fade-in-up" style="transition-delay: 100ms;">
+                    <div style="width:48px; height:48px; border-radius:12px; background:rgba(139,92,246,0.1); color:var(--accent-purple); display:flex; align-items:center; justify-content:center; margin-bottom:1.5rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                    </div>
+                    <h3 class="heading-md">AI Idea Generator</h3>
+                    <p class="text-muted">Stuck? Use our proprietary AI mentor to brainstorm validated B2B SaaS ideas, analyze competitors, and map out PMF.</p>
+                </div>
+
+                <div class="glass-card interactive-card fade-in-up" style="transition-delay: 200ms;">
+                    <div style="width:48px; height:48px; border-radius:12px; background:rgba(34,211,238,0.1); color:var(--accent-cyan); display:flex; align-items:center; justify-content:center; margin-bottom:1.5rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                    </div>
+                    <h3 class="heading-md">Interactive Pitch Builder</h3>
+                    <p class="text-muted">Create stunning Decks straight from your dashboard. Export to PDF or share secure viewing links with investors.</p>
+                </div>
+            </div>
+
+            <div class="mt-12 glass-card fade-in-up" style="padding: 0; overflow: hidden; display: flex; flex-wrap: wrap;">
+                <div style="flex: 1 1 50%; min-width: 300px; padding: 4rem;">
+                    <span class="text-gradient" style="font-weight:600; text-transform:uppercase; letter-spacing:0.05em;">Startup Dashboard</span>
+                    <h2 class="heading-lg mt-4">Manage your entire team.</h2>
+                    <p class="text-muted mb-12">Track feature sprints, equity splits, assign tasks, and securely store your cap table all in one central UI.</p>
+                    <button class="btn btn-secondary" onclick="openModal('Request Dashboard Access', 'We are in closed beta for dashboards.')">Explore Dashboard</button>
+                </div>
+                <div style="flex: 1 1 50%; min-width: 300px; background: #000; position:relative;">
+                    <img src="https://images.pexels.com/photos/7413910/pexels-photo-7413910.jpeg" alt="Dashboard Preview" style="object-fit:cover; width:100%; height:100%; opacity:0.8;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="heading-lg">Idea to MVP in 4 Steps.</h2>
+            </div>
+            <div class="grid-4 text-center">
+                <div class="fade-in-up" style="transition-delay: 0ms;">
+                    <div style="width:64px; height:64px; border-radius:50%; background:var(--bg-navy-light); border:1px solid var(--border-light); margin:0 auto 1.5rem; display:flex; align-items:center; justify-content:center; font-size:1.5rem; font-weight:700;">1</div>
+                    <h4 class="mb-4">Post Idea</h4>
+                    <p class="text-muted font-sm">Flesh out your concept securely and get AI feedback.</p>
+                </div>
+                <div class="fade-in-up" style="transition-delay: 100ms;">
+                    <div style="width:64px; height:64px; border-radius:50%; background:var(--bg-navy-light); border:1px solid var(--border-light); margin:0 auto 1.5rem; display:flex; align-items:center; justify-content:center; font-size:1.5rem; font-weight:700;">2</div>
+                    <h4 class="mb-4">Find Team</h4>
+                    <p class="text-muted font-sm">Match with developers, designers, and marketers.</p>
+                </div>
+                <div class="fade-in-up" style="transition-delay: 200ms;">
+                    <div style="width:64px; height:64px; border-radius:50%; background:var(--bg-navy-light); border:1px solid var(--border-light); margin:0 auto 1.5rem; display:flex; align-items:center; justify-content:center; font-size:1.5rem; font-weight:700;">3</div>
+                    <h4 class="mb-4">Build Faster</h4>
+                    <p class="text-muted font-sm">Use our Learning Hub and Mentors to skip mistakes.</p>
+                </div>
+                <div class="fade-in-up" style="transition-delay: 300ms;">
+                    <div style="width:64px; height:64px; border-radius:50%; background:linear-gradient(135deg, var(--accent-electric), var(--accent-purple)); margin:0 auto 1.5rem; display:flex; align-items:center; justify-content:center; font-size:1.5rem; font-weight:700; color:white; box-shadow:0 0 20px rgba(139,92,246,0.5);">4</div>
+                    <h4 class="mb-4">Demo Day</h4>
+                    <p class="text-muted font-sm">Pitch live to our network of angel investors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Showcase / Mixed Sections -->
+    <section id="community" class="section">
+        <div class="container grid-2">
+            
+            <div class="glass-card fade-in-up" style="padding:0; overflow:hidden;">
+                <img src="https://images.pexels.com/photos/6914016/pexels-photo-6914016.jpeg" alt="Community" style="height:300px; width:100%; object-fit:cover;">
+                <div style="padding: 2.5rem;">
+                    <h3 class="heading-md">Founder Community</h3>
+                    <p class="text-muted mb-12">Connect with 10k+ ambitious founders on our exclusive feed. Share progress, ask for code reviews, or get GTM advice.</p>
+                    <a href="https://www.instagram.com/hirevoa/?hl=en" target="_blank" class="btn btn-secondary" style="width:100%;">View Instagram Feed</a>
+                </div>
+            </div>
+
+            <div class="glass-card fade-in-up" style="padding:0; overflow:hidden; transition-delay: 100ms;">
+                <img src="https://images.pexels.com/photos/7414050/pexels-photo-7414050.jpeg" alt="Mentors" style="height:300px; width:100%; object-fit:cover;">
+                <div style="padding: 2.5rem;">
+                    <h3 class="heading-md">Expert Mentorship</h3>
+                    <p class="text-muted mb-12">Stuck on infrastructure scaling or Series A pitching? Book 1-on-1s directly with Ex-FAANG leads and YC alumni.</p>
+                    <button class="btn btn-secondary" style="width:100%;" onclick="openModal('Book Mentor', 'Browse availability')">Browse Mentors</button>
+                </div>
+            </div>
+
+            <div class="glass-card fade-in-up" style="padding:0; overflow:hidden;">
+                <img src="https://images.pexels.com/photos/6774948/pexels-photo-6774948.jpeg" alt="Learning Hub" style="height:300px; width:100%; object-fit:cover;">
+                <div style="padding: 2.5rem;">
+                    <h3 class="heading-md">Learning Hub</h3>
+                    <p class="text-muted mb-12">Access premium guides: "Validating B2B in 48 Hours", "Y-Combinator App Teardowns", and "No-code MVPs".</p>
+                    <button class="btn btn-secondary" style="width:100%;" onclick="openModal('Access Hub', 'Unlock all premium startup guides')">Access Hub</button>
+                </div>
+            </div>
+
+            <div class="glass-card fade-in-up" style="padding:0; overflow:hidden; transition-delay: 100ms;">
+                <img src="https://images.pexels.com/photos/7414207/pexels-photo-7414207.jpeg" alt="Demo Day" style="height:300px; width:100%; object-fit:cover;">
+                <div style="padding: 2.5rem;">
+                    <h3 class="heading-md">Live Demo Day</h3>
+                    <p class="text-muted mb-12">Launch your polished product on the Hirevoa frontpage. Get upvoted by peers and scouted by early-stage investors.</p>
+                    <button class="btn btn-secondary" style="width:100%;" onclick="openModal('Submit Pitch', 'Enter your startup in the next batch')">Submit Pitch</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" style="background:var(--bg-navy-light); border-top:1px solid var(--border-light); border-bottom:1px solid var(--border-light);">
+        <div class="container">
+            <h2 class="heading-lg text-center mb-16 fade-in-up">Founders love Hirevoa</h2>
+            
+            <div class="grid-3">
+                <div class="glass-card fade-in-up" style="padding:2rem;">
+                    <div style="display:flex; gap:1rem; align-items:center; margin-bottom:1.5rem;">
+                        <img src="https://images.pexels.com/photos/356056/pexels-photo-356056.jpeg" alt="CEO" style="width:50px; height:50px; border-radius:50%; object-fit:cover;">
+                        <div>
+                            <h4 style="font-size:1rem; margin:0;">David Chen</h4>
+                            <p class="text-muted" style="font-size:0.8rem; margin:0;">Founder, NexusDB</p>
+                        </div>
+                    </div>
+                    <p style="font-size:0.95rem; line-height:1.6;">"I had the backend completely finished but my UI was terrible. Connected with a designer on Hirevoa within 2 days, and we launched to $4k MRR our first month."</p>
+                </div>
+
+                <div class="glass-card fade-in-up" style="padding:2rem; transition-delay:100ms;">
+                    <div style="display:flex; gap:1rem; align-items:center; margin-bottom:1.5rem;">
+                        <img src="https://images.pexels.com/photos/6774944/pexels-photo-6774944.jpeg" alt="Founder" style="width:50px; height:50px; border-radius:50%; object-fit:cover;">
+                        <div>
+                            <h4 style="font-size:1rem; margin:0;">Sarah Jenkins</h4>
+                            <p class="text-muted" style="font-size:0.8rem; margin:0;">Co-founder, AI-Scribe</p>
+                        </div>
+                    </div>
+                    <p style="font-size:0.95rem; line-height:1.6;">"The AI Idea Generator literally pivoted our business model. We realized B2C was saturated and moved strictly to Enterprise. The Mentor Hub sealed the deal for us."</p>
+                </div>
+
+                <div class="glass-card fade-in-up" style="padding:2rem; transition-delay:200ms;">
+                    <div style="display:flex; gap:1rem; align-items:center; margin-bottom:1.5rem;">
+                        <img src="https://images.pexels.com/photos/7213439/pexels-photo-7213439.jpeg" alt="CTO" style="width:50px; height:50px; border-radius:50%; object-fit:cover;">
+                        <div>
+                            <h4 style="font-size:1rem; margin:0;">Marcus R.</h4>
+                            <p class="text-muted" style="font-size:0.8rem; margin:0;">Solo Builder</p>
+                        </div>
+                    </div>
+                    <p style="font-size:0.95rem; line-height:1.6;">"Using the dashboard to track equity and feature sprints is insane. It's like having Linear, Github, and LinkedIn combined but exclusively for pre-seed startups."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Premium Plan -->
+    <section id="pricing" class="section">
+        <div class="container">
+            <div class="text-center mb-16 fade-in-up">
+                <span class="text-gradient" style="font-weight:600; text-transform:uppercase; letter-spacing:0.05em;">Simple Pricing</span>
+                <h2 class="heading-lg mt-4">Elevate your startup journey</h2>
+                <p class="subtitle">Join thousands of founders launching products faster.</p>
+            </div>
+
+            <div class="grid-2" style="max-width:900px; margin: 0 auto; align-items:center;">
+                
+                <!-- Free Plan -->
+                <div class="glass-card fade-in-up pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="heading-md">Hacker Plan</h3>
+                        <p class="text-muted mb-4">Start visualizing your concepts.</p>
+                        <div class="price">Free<span>/forever</span></div>
+                    </div>
+                    <ul class="features-list">
+                        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Basic access to Platform</li>
+                        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Browse Community Feed</li>
+                        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> View Public Ideas</li>
+                        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Join 1 Startup per Month</li>
+                    </ul>
+                    <button class="btn btn-secondary" style="width:100%;" onclick="openModal('Create Free Account', 'Start hacking today.')">Get Started Free</button>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="glass-card fade-in-up pricing-card" style="border-color:var(--accent-purple); box-shadow:0 0 40px rgba(139,92,246,0.15); transform:scale(1.05); z-index:10;">
+                    <div style="position:absolute; top:0; right:0; background:linear-gradient(135deg, var(--accent-electric), var(--accent-purple)); color:white; padding:0.25rem 1rem; border-bottom-left-radius:1rem; font-size:0.75rem; font-weight:700; text-transform:uppercase;">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="heading-md text-gradient">Premium Plan</h3>
+                        <p class="text-muted mb-4">Everything an ambitious founder needs.</p>
+                        <div class="price">₹2000<span>/lifetime</span></div>
+                    </div>
+                    <ul class="features-list">
+                        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-electric)" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Unlimited AI Mentor Access</li>
+                        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-electric)" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Top-tier Priority Matching</li>
+                        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-electric)" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Book 1-on-1 Mentor Sessions</li>
+                        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-electric)" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Full Dashboard & Pitch Builder</li>
+                        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-electric)" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Submit to Demo Day</li>
+                    </ul>
+                    <a href="https://wa.me/918837620949?text=Hi%20I%20want%20to%20join%20Hirevoa%20Premium" target="_blank" class="btn btn-whatsapp" style="width:100%;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                        Upgrade to Premium
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="./index.html" class="logo mb-12">Hirevoa</a>
+                <p class="text-muted" style="font-size:0.9rem; max-width:250px;">Turn your zero into one. The absolute all-in-one ecosystem for early stage startups and ambitious founders.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Platform</h4>
+                <ul>
+                    <li><a href="#" onclick="openModal('Features', 'Browse features')">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="./demo.html">Demo Day</a></li>
+                    <li><a href="#" onclick="openModal('Dashboard', 'Sign in required')">Dashboard</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="#" onclick="openModal('Careers', 'Hiring soon!')">Careers</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Community</h4>
+                <ul>
+                    <li><a href="https://www.instagram.com/hirevoa/?hl=en" target="_blank">Instagram</a></li>
+                    <li><a href="./community.html">Feed</a></li>
+                    <li><a href="./learning.html">Learning Hub</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2024 Hirevoa Inc. All rights reserved.</p>
+            <div style="display:flex; gap:1.5rem;">
+                <a href="#" onclick="openModal('Privacy Policy', 'Standard disclaimer')">Privacy Policy</a>
+                <a href="#" onclick="openModal('Terms of Service', 'Standard terms apply')">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+</html>
+
+

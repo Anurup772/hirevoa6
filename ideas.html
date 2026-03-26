@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hirevoa | Startup Ideas</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+
+        <!-- Navbar -->
+    <nav id="navbar" class="navbar">
+        <div class="navbar-container">
+            <a href="./index.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="text-gradient"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                Hirevoa
+            </a>
+            <div class="nav-links">
+                <a href="./index.html" class="nav-link" style="display:none;">Home</a>
+                <a href="./ideas.html" class="nav-link">Ideas</a>
+                <a href="./cofounder.html" class="nav-link">Co-founder</a>
+                <a href="./join.html" class="nav-link">Join</a>
+                <a href="./learning.html" class="nav-link">Learning</a>
+                <a href="./mentors.html" class="nav-link">Mentors</a>
+                <a href="./community.html" class="nav-link">Community</a>
+                <a href="./demo.html" class="nav-link">Demo Day</a>
+                <a href="./founders.html" class="nav-link">Founders</a>
+                <a href="./about.html" class="nav-link">About</a>
+                <a href="./contact.html" class="nav-link">Contact</a>
+                <button class="btn btn-primary" onclick="openModal('Get Started', 'Create your founder profile.')">Join Now</button>
+            </div>
+             <button id="mobile-menu-btn" class="mobile-menu-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M4 6h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="./index.html" class="nav-link" style="display:none;">Home</a>
+            <a href="./ideas.html" class="nav-link">Ideas</a>
+            <a href="./cofounder.html" class="nav-link">Co-founder</a>
+            <a href="./join.html" class="nav-link">Join</a>
+            <a href="./learning.html" class="nav-link">Learning</a>
+            <a href="./mentors.html" class="nav-link">Mentors</a>
+            <a href="./community.html" class="nav-link">Community</a>
+            <a href="./demo.html" class="nav-link">Demo Day</a>
+            <a href="./founders.html" class="nav-link">Founders</a>
+            <a href="./about.html" class="nav-link">About</a>
+            <a href="./contact.html" class="nav-link">Contact</a>
+            <button class="btn btn-primary" style="margin-top:1rem;" onclick="openModal('Get Started', 'Create your founder profile.')">Join Now</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="section" style="padding-top:12rem; min-height:100vh;">
+        <div class="container fade-in-up">
+            <div class="text-center mb-16">
+                <span class="hero-subtitle">Idea Board</span>
+                <h1 class="heading-lg">Discover Validadated Startups</h1>
+                <p class="subtitle">Join these teams as a founding engineer, or get inspired to build your own.</p>
+                <button class="btn btn-primary" onclick="openModal('Post an Idea', 'Submit your startup concept securely.')">Post Your Idea</button>
+            </div>
+
+            <div class="grid-2">
+                
+                <div class="glass-card interactive-card">
+                    <div style="display:flex; justify-content:space-between; align-items:start; margin-bottom:1rem;">
+                        <h3 class="heading-md" style="margin:0;">AI Legal Assistant</h3>
+                        <span style="font-size:0.75rem; background:rgba(34,211,238,0.1); color:var(--accent-cyan); padding:0.25rem 0.5rem; border-radius:4px; border:1px solid rgba(34,211,238,0.3);">B2B SaaS</span>
+                    </div>
+                    <p class="text-muted" style="margin-bottom:1.5rem;">An LLM trained strictly on corporate contract law that instantly redlines standard vendor agreements for startups without needing $500/hr counsel.</p>
+                    <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border-light); padding-top:1rem;">
+                        <span class="text-muted" style="font-size:0.875rem;">Looking for: Full Stack Dev</span>
+                        <button class="btn btn-secondary" style="padding:0.5rem 1rem;" onclick="openModal('Connect Request', 'Send a message to this founder.')">Connect</button>
+                    </div>
+                </div>
+
+                <div class="glass-card interactive-card">
+                    <div style="display:flex; justify-content:space-between; align-items:start; margin-bottom:1rem;">
+                        <h3 class="heading-md" style="margin:0;">Nexus Hardware</h3>
+                        <span style="font-size:0.75rem; background:rgba(139,92,246,0.1); color:var(--accent-purple); padding:0.25rem 0.5rem; border-radius:4px; border:1px solid rgba(139,92,246,0.3);">Hardware</span>
+                    </div>
+                    <p class="text-muted" style="margin-bottom:1.5rem;">A specialized ergonomic keyboard with deeply integrated e-ink displays on the keycaps to dynamically map shortcuts for Premiere and Figma.</p>
+                    <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border-light); padding-top:1rem;">
+                        <span class="text-muted" style="font-size:0.875rem;">Looking for: Hardware Engineer</span>
+                        <button class="btn btn-secondary" style="padding:0.5rem 1rem;" onclick="openModal('Connect Request', 'Send a message to this founder.')">Connect</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+    <script src="./script.js"></script>
+</body>
+</html>
+
+

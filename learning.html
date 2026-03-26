@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hirevoa | Learning Hub</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+
+        <!-- Navbar -->
+    <nav id="navbar" class="navbar">
+        <div class="navbar-container">
+            <a href="./index.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="text-gradient"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                Hirevoa
+            </a>
+            <div class="nav-links">
+                <a href="./index.html" class="nav-link" style="display:none;">Home</a>
+                <a href="./ideas.html" class="nav-link">Ideas</a>
+                <a href="./cofounder.html" class="nav-link">Co-founder</a>
+                <a href="./join.html" class="nav-link">Join</a>
+                <a href="./learning.html" class="nav-link">Learning</a>
+                <a href="./mentors.html" class="nav-link">Mentors</a>
+                <a href="./community.html" class="nav-link">Community</a>
+                <a href="./demo.html" class="nav-link">Demo Day</a>
+                <a href="./founders.html" class="nav-link">Founders</a>
+                <a href="./about.html" class="nav-link">About</a>
+                <a href="./contact.html" class="nav-link">Contact</a>
+                <button class="btn btn-primary" onclick="openModal('Get Started', 'Create your founder profile.')">Join Now</button>
+            </div>
+             <button id="mobile-menu-btn" class="mobile-menu-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M4 6h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="./index.html" class="nav-link" style="display:none;">Home</a>
+            <a href="./ideas.html" class="nav-link">Ideas</a>
+            <a href="./cofounder.html" class="nav-link">Co-founder</a>
+            <a href="./join.html" class="nav-link">Join</a>
+            <a href="./learning.html" class="nav-link">Learning</a>
+            <a href="./mentors.html" class="nav-link">Mentors</a>
+            <a href="./community.html" class="nav-link">Community</a>
+            <a href="./demo.html" class="nav-link">Demo Day</a>
+            <a href="./founders.html" class="nav-link">Founders</a>
+            <a href="./about.html" class="nav-link">About</a>
+            <a href="./contact.html" class="nav-link">Contact</a>
+            <button class="btn btn-primary" style="margin-top:1rem;" onclick="openModal('Get Started', 'Create your founder profile.')">Join Now</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="section" style="padding-top:12rem; min-height:100vh;">
+        <div class="container fade-in-up">
+            <div class="text-center mb-16">
+                <h1 class="heading-lg">Learning Hub</h1>
+                <p class="subtitle">Tactical masterclasses to build faster and smarter without mistakes.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="glass-card interactive-card" style="padding:0; overflow:hidden;">
+                    <img src="https://images.pexels.com/photos/6774948/pexels-photo-6774948.jpeg" style="width:100%; height:200px; object-fit:cover;">
+                    <div style="padding:1.5rem;">
+                        <span class="text-gradient" style="font-size:0.75rem; font-weight:700; text-transform:uppercase;">Masterclass</span>
+                        <h3 class="heading-md mt-4">Validating B2B Ideas</h3>
+                        <p class="text-muted mb-4">Learn how to do customer discovery interviews and secure LOIs before writing any code.</p>
+                        <button class="btn btn-secondary" style="width:100%;" onclick="openModal('Unlock Course', 'Requires Premium Plan.')">Start Course</button>
+                    </div>
+                </div>
+
+                 <div class="glass-card interactive-card" style="padding:0; overflow:hidden;">
+                    <img src="https://images.pexels.com/photos/7414050/pexels-photo-7414050.jpeg" style="width:100%; height:200px; object-fit:cover;">
+                    <div style="padding:1.5rem;">
+                        <span class="text-gradient" style="font-size:0.75rem; font-weight:700; text-transform:uppercase;">Accelerators</span>
+                        <h3 class="heading-md mt-4">Ultimate YC App Guide</h3>
+                        <p class="text-muted mb-4">A deep dive into crafting the perfect Y-Combinator application and intro video.</p>
+                        <button class="btn btn-secondary" style="width:100%;" onclick="openModal('Unlock Course', 'Requires Premium Plan.')">Start Course</button>
+                    </div>
+                </div>
+
+                <div class="glass-card interactive-card" style="padding:0; overflow:hidden;">
+                    <img src="https://images.pexels.com/photos/3619918/pexels-photo-3619918.jpeg" style="width:100%; height:200px; object-fit:cover;">
+                    <div style="padding:1.5rem;">
+                        <span class="text-gradient" style="font-size:0.75rem; font-weight:700; text-transform:uppercase;">Execution</span>
+                        <h3 class="heading-md mt-4">Iterating MVP in 7 Days</h3>
+                        <p class="text-muted mb-4">Stop perfecting the code. Learn how to ship a scrappy V1 and start collecting data.</p>
+                        <button class="btn btn-secondary" style="width:100%;" onclick="openModal('Unlock Course', 'Requires Premium Plan.')">Start Course</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="./script.js"></script>
+</body>
+</html>
+
+

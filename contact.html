@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hirevoa | Contact Us</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+
+        <!-- Navbar -->
+    <nav id="navbar" class="navbar">
+        <div class="navbar-container">
+            <a href="./index.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="text-gradient"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                Hirevoa
+            </a>
+            <div class="nav-links">
+                <a href="./index.html" class="nav-link" style="display:none;">Home</a>
+                <a href="./ideas.html" class="nav-link">Ideas</a>
+                <a href="./cofounder.html" class="nav-link">Co-founder</a>
+                <a href="./join.html" class="nav-link">Join</a>
+                <a href="./learning.html" class="nav-link">Learning</a>
+                <a href="./mentors.html" class="nav-link">Mentors</a>
+                <a href="./community.html" class="nav-link">Community</a>
+                <a href="./demo.html" class="nav-link">Demo Day</a>
+                <a href="./founders.html" class="nav-link">Founders</a>
+                <a href="./about.html" class="nav-link">About</a>
+                <a href="./contact.html" class="nav-link">Contact</a>
+                <button class="btn btn-primary" onclick="openModal('Get Started', 'Create your founder profile.')">Join Now</button>
+            </div>
+             <button id="mobile-menu-btn" class="mobile-menu-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M4 6h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="./index.html" class="nav-link" style="display:none;">Home</a>
+            <a href="./ideas.html" class="nav-link">Ideas</a>
+            <a href="./cofounder.html" class="nav-link">Co-founder</a>
+            <a href="./join.html" class="nav-link">Join</a>
+            <a href="./learning.html" class="nav-link">Learning</a>
+            <a href="./mentors.html" class="nav-link">Mentors</a>
+            <a href="./community.html" class="nav-link">Community</a>
+            <a href="./demo.html" class="nav-link">Demo Day</a>
+            <a href="./founders.html" class="nav-link">Founders</a>
+            <a href="./about.html" class="nav-link">About</a>
+            <a href="./contact.html" class="nav-link">Contact</a>
+            <button class="btn btn-primary" style="margin-top:1rem;" onclick="openModal('Get Started', 'Create your founder profile.')">Join Now</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="section" style="padding-top:12rem; min-height:100vh;">
+        <div class="container fade-in-up">
+            <div class="grid-2" style="gap:4rem; align-items:center;">
+                
+                <div>
+                    <h1 class="heading-xl">Let's talk.</h1>
+                    <p class="subtitle" style="margin-bottom:2rem; max-width:100%;">Have questions about pricing, partnerships, or need support? Reach out directly.</p>
+                    
+                    <div style="display:flex; flex-direction:column; gap:1.5rem;">
+                        <div style="display:flex; align-items:center; gap:1rem;">
+                            <div style="width:48px; height:48px; border-radius:12px; background:rgba(255,255,255,0.05); display:flex; align-items:center; justify-content:center;">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-electric)" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <span style="font-size:1.125rem; font-weight:500;">hello@hirevoa.com</span>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:1rem;">
+                            <div style="width:48px; height:48px; border-radius:12px; background:rgba(255,255,255,0.05); display:flex; align-items:center; justify-content:center;">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-purple)" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                            </div>
+                            <span style="font-size:1.125rem; font-weight:500;">@hirevoa</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card" style="padding:2.5rem;">
+                    <form onsubmit="event.preventDefault(); alert('We received your message!'); this.reset();" style="display:flex; flex-direction:column; gap:1rem;">
+                        <input type="text" class="custom-input" placeholder="Full Name" required>
+                        <input type="email" class="custom-input" placeholder="Work Email" required>
+                        <select class="custom-input">
+                            <option>Enterprise Inquiry</option>
+                            <option>Premium Plan Support</option>
+                            <option>Press</option>
+                        </select>
+                        <textarea class="custom-input" rows="4" placeholder="How can we help?" required style="resize:vertical;"></textarea>
+                        <button type="submit" class="btn btn-primary" style="padding:1rem;">Send Secure Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </main>
+    <script src="./script.js"></script>
+</body>
+</html>
+
+
